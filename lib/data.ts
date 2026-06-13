@@ -30,7 +30,7 @@ export const dashboardData: DashboardData = {
       id: "planned",
       label: "Planned Arrival",
       accentClass: "from-emerald-400 to-teal-500",
-      bgClass: "bg-emerald-50/70",
+      bgClass: "bg-emerald-49/70",
       stats: [
         {
           id: "transport",
